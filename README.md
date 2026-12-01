@@ -1,76 +1,74 @@
-# Welcome! ⚡ 
+<h1 align="center">Hi, I'm Andres Guanipa 👋</h1>
 
-<p>
-  <img align="left" width="427" height="228" src="https://blog.dankicode.com/wp-content/uploads/2018/03/introdu%C3%A7%C3%A3o-ao-javascript.png">
-  
-### My Personal Profile 
----
-
-My Name is Andres Guanipa.  I'm a...
-
-:mortar_board: Software Engineer<br>
-:computer: MERN Stack Developer <br>
-:book: Self-taught person <br>
-👨‍💻 Geek <br>
+<p align="center">
+  <b>Software Engineer at PF Staffing Services</b> · Full-Stack Developer · Salt Lake City, Utah
 </p>
 
-<br> 
+<p align="center">
+  <a href="https://andresguanipa.github.io/"><img src="https://img.shields.io/badge/Portfolio-andresguanipa.github.io-7c83ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/andreseguanipa/"><img src="https://img.shields.io/badge/LinkedIn-andreseguanipa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:andreseguanipa1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
 
-# 👨‍💼 About me
+## 👨‍💼 About me
 
-*I'm a Software Engineer at Rafael Belloso Chacín University (URBE) in Maracaibo, Venezuela with very good grades.*
+I design and build scalable systems that streamline **workforce scheduling, payroll processing and internal operations** with Next.js, Prisma and PostgreSQL.
 
-*Passionate about what I do, I enjoy learning new things and making amazing applications.*
+- 💼 Software Engineer at **PF Staffing Services** (Utah) — previously Account Manager, so I understand the business before I automate it.
+- 🎓 **Computer Engineering, Cum Laude** — Universidad Rafael Belloso Chacín (URBE), Maracaibo, Venezuela.
+- 📜 Certifications: Next.js for production · Java Spring · English for Developers.
+- 🌎 Bilingual: Spanish (native) and English.
 
-*I am also a self-taught person. I am constantly learning new things about Programming and Web Development with four years in this profession.*
+> **The only way to do great work is to love what you do.**
 
-*Also, I always say:*
-
->**The only way to do great work is to love what you do.**
-
-<br>
+🌐 **See my experience and projects at [andresguanipa.github.io](https://andresguanipa.github.io/)**
 
 ---
 
-# 🧠 My knowledge
-### :computer: Main programming languages & development technologies
-[![Generic badge](https://img.shields.io/badge/JavaScript-✓-brightgreen.svg?style=for-the-badge&logo=javascript)](https://javascript.info/)
-[![Generic badge](https://img.shields.io/badge/NodeJS-✓-brightgreen.svg?style=for-the-badge&logo=Node.js)](https://nodejs.org/)
-[![Generic badge](https://img.shields.io/badge/PHP-75%25-brightgreen.svg?style=for-the-badge&logo=php)](https://www.php.net/)
-[![Generic badge](https://img.shields.io/badge/Python-50%25-brightgreen.svg?style=for-the-badge&logo=python)](https://www.python.org/)
-[![Generic badge](https://img.shields.io/badge/TypeScript-✓-brightgreen.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/docs/home.html)
-[![Generic badge](https://img.shields.io/badge/Java-✓-brightgreen.svg?style=for-the-badge&logo=Java&logoColor=white)](https://www.java.com/)
-[![Generic badge](https://img.shields.io/badge/HTML5-88%25-brightgreen.svg?style=for-the-badge&logo=html5)](https://html.spec.whatwg.org/multipage/)
-[![Generic badge](https://img.shields.io/badge/JSON-85%25-brightgreen.svg?style=for-the-badge&logo=json)](https://www.json.org/json-en.html)
-[![Generic badge](https://img.shields.io/badge/NPM-✓-brightgreen.svg?style=for-the-badge&logo=npm)](https://www.npmjs.com/~jasp402)
+## 🧠 Tech stack
 
-<br>
+**Languages**
 
-:floppy_disk: Database technologies & Structured Query Language
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-[![Generic badge](https://img.shields.io/badge/MongoDB-70%25-brightgreen.svg?style=for-the-badge&labelColor=40A4C4&logo=mongodb)](https://docs.mongodb.com/)
-[![Generic badge](https://img.shields.io/badge/MySQL-80%25-brightgreen.svg?style=for-the-badge&labelColor=40A4C4&logo=mysql)](https://shields.io/)
-[![Generic badge](https://img.shields.io/badge/PostgreSQL-✓-brightgreen.svg?style=for-the-badge&labelColor=40A4C4&logo=postgresql)](https://shields.io/)
-[![Generic badge](https://img.shields.io/badge/IndexedDB-✓-brightgreen.svg?style=for-the-badge&labelColor=106d9f)](https://developer.mozilla.org/es/docs/Web/API/IndexedDB_API)
+**Frontend**
 
-<br>
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 
-:wrench: Frameworks & Libraries
+**Backend**
 
-[![Generic badge](https://img.shields.io/badge/NextJS-✓-brightgreen.svg?style=for-the-badge&labelColor=106d9f&logo=next.js)](https://nextjs.org/)
-[![Generic badge](https://img.shields.io/badge/ReactJS-✓-brightgreen.svg?style=for-the-badge&labelColor=106d9f&logo=react)](https://shields.io/)
-[![Generic badge](https://img.shields.io/badge/ExpressJS-✓-brightgreen.svg?style=for-the-badge&labelColor=106d9f&logo=express)](https://shields.io/)
-[![Generic badge](https://img.shields.io/badge/Spring-75%25-brightgreen.svg?style=for-the-badge&labelColor=106d9f&logo=spring)](https://shields.io/)
-[![Generic badge](https://img.shields.io/badge/Bootstrap-✓-brightgreen.svg?style=for-the-badge&labelColor=106d9f&logo=bootstrap)](https://shields.io/)
-[![Generic badge](https://img.shields.io/badge/GIT-✓-brightgreen.svg?style=for-the-badge&labelColor=106d9f&logo=git)](https://shields.io/)
-[![Generic badge](https://img.shields.io/badge/Nodemon-✓-brightgreen.svg?style=for-the-badge&labelColor=106d9f&logo=nodemon)](https://shields.io/)
-[![Generic badge](https://img.shields.io/badge/WordPress-✓-brightgreen.svg?style=for-the-badge&labelColor=106d9f&logo=wordpress)](https://shields.io/)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
-<br>
+**Data**
 
-:paperclip: Other tools and libraries
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-[![Generic badge](https://img.shields.io/badge/Sequelize-✓-brightgreen.svg?style=for-the-badge&labelColor=106d9f)](https://sequelize.org/)
-[![Generic badge](https://img.shields.io/badge/Hibernate-70%25-brightgreen.svg?style=for-the-badge&labelColor=106d9f&logo=hibernate)](https://hibernate.org/)
+**Cloud & tools**
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+
+---
+
+<p align="center">
+  <a href="https://andresguanipa.github.io/"><b>andresguanipa.github.io</b></a> ·
+  <a href="https://www.linkedin.com/in/andreseguanipa/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/andres_guanipa/">Instagram</a>
+</p>
